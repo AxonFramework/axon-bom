@@ -1,6 +1,13 @@
+> [!IMPORTANT]
+> ## 📦 This repository is archived
+>
+> The Axon Framework BOM has moved into **Axon Framework** and thus is no longer maintained here.
+> Please use the new location for the latest releases, issues and pull requests:
+>
+> - 💻 **Source code:** [`axon-bom` module in Axon Framework](https://github.com/AxonIQ/AxonFramework/blob/main/axon-framework-bom/pom.xml)
+> - 📚 **Documentation:** - can be found [here](https://docs.axoniq.io/axon-framework-reference/latest/modules/#_axon_framework_bill_of_materials)
+
 # Axon Bill of Materials
-[![Maven Central](https://img.shields.io/maven-central/v/org.axonframework/axon-bom)](https://central.sonatype.com/artifact/org.axonframework/axon-bom)
-![Build Status](https://github.com/AxonFramework/axon-bom/actions/workflows/maven.yml/badge.svg?branch=master)
 
 This project provides Maven managed dependencies for all Axon artifacts.
 Using `axon-bom` inside a dependency management system ensures the compatibility of Axon's dependencies.
